@@ -674,6 +674,10 @@
       {
         "Soulreaper axe": [
           28338
+        ],
+        "Obligator": [
+          34717,
+          34715
         ]
       },
       {
@@ -814,11 +818,11 @@
         "Elder maul": [
           21003
         ],
-        "Colossal blade": [
-          27021
-        ],
         "Noxious halberd": [
           29796
+        ],
+        "Colossal blade": [
+          27021
         ]
       },
       {
@@ -833,11 +837,14 @@
           23987,
           23989,
           24125
+        ],
+        "Zombie axe": [
+          28810
         ]
       },
       {
-        "Zombie axe": [
-          28810
+        "Hallowfell": [
+          34027
         ],
         "Belle's folly": [
           31248
@@ -867,6 +874,10 @@
         "Scythe of Vitur": [
           22486,
           22325
+        ],
+        "Obligator": [
+          34717,
+          34715
         ]
       },
       {
@@ -915,6 +926,10 @@
           4960,
           4961,
           4962
+        ],
+        "Dragon mace": [
+          1434,
+          28027
         ]
       }
     ],

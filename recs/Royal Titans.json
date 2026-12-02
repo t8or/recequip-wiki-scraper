@@ -1426,6 +1426,11 @@
     ],
     "weapon": [
       {
+        "Ascension crossbows": [
+          34681
+        ]
+      },
+      {
         "Toxic blowpipe": [
           12924,
           12926
@@ -1443,11 +1448,6 @@
         ],
         "Zaryte crossbow": [
           26374
-        ]
-      },
-      {
-        "Armadyl crossbow": [
-          11785
         ]
       }
     ],
@@ -1474,14 +1474,17 @@
     ],
     "ammo": [
       {
-        "Rada's blessing 4": [
-          22947
+        "Diamond ascension bolts (e)": [
+          34696
         ],
         "Ruby dragon bolts (e)": [
           21944
         ]
       },
       {
+        "Rada's blessing 4": [
+          22947
+        ],
         "Rada's blessing 3": [
           22945
         ]
