@@ -549,11 +549,8 @@
         ]
       },
       {
-        "Amethyst arrow": [
-          21326,
-          21332,
-          21334,
-          21336
+        "Seeking amethyst arrow": [
+          33589
         ]
       }
     ],
@@ -1072,34 +1069,27 @@
         ]
       },
       {
-        "Ascension crossbows": [
-          34681
-        ],
         "Scythe of Vitur": [
           22486,
           22325
         ]
       },
       {
-        "Inquisitor's mace": [
-          24417
-        ],
         "Soulreaper axe": [
           28338
+        ],
+        "Inquisitor's mace": [
+          24417
+        ]
+      },
+      {
+        "Ascension crossbows": [
+          34681
         ]
       },
       {
         "Zaryte crossbow": [
           26374
-        ]
-      },
-      {
-        "Armadyl crossbow": [
-          11785
-        ],
-        "Dragon crossbow": [
-          21902,
-          28053
         ]
       }
     ],

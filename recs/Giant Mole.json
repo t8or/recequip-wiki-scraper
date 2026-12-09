@@ -285,6 +285,9 @@
     ],
     "weapon": [
       {
+        "Ascension crossbows": [
+          34681
+        ],
         "Twisted bow": [
           20997
         ]
@@ -478,6 +481,12 @@
       {
         "Zaryte crossbow": [
           26374
+        ]
+      },
+      {
+        "Webweaver bow": [
+          27652,
+          27655
         ]
       }
     ]
