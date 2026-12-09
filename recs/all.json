@@ -22394,6 +22394,9 @@
         ],
         "weapon": [
           {
+            "Ascension crossbows": [
+              34681
+            ],
             "Twisted bow": [
               20997
             ]
@@ -22587,6 +22590,12 @@
           {
             "Zaryte crossbow": [
               26374
+            ]
+          },
+          {
+            "Webweaver bow": [
+              27652,
+              27655
             ]
           }
         ]
@@ -26271,6 +26280,14 @@
               29031,
               29049
             ],
+            "Blessed body": [
+              12492,
+              12508,
+              12500,
+              10378,
+              10386,
+              10370
+            ],
             "Elite void top": [
               13072,
               20467,
@@ -26333,6 +26350,14 @@
               29007,
               29033,
               29052
+            ],
+            "Blessed chaps": [
+              12494,
+              12510,
+              12502,
+              10380,
+              10388,
+              10372
             ],
             "Elite void robe": [
               13073,
@@ -26875,6 +26900,11 @@
             "Dragon boots": [
               11840,
               28055
+            ]
+          },
+          {
+            "Mixed hide boots": [
+              29286
             ]
           }
         ],
@@ -28302,6 +28332,12 @@
           }
         ],
         "weapon": [
+          {
+            "Obligator": [
+              34717,
+              34715
+            ]
+          },
           {
             "Keris partisan of breaching": [
               25981
@@ -34855,8 +34891,8 @@
         ],
         "feet": [
           {
-            "Avernic treads (pr)": [
-              31091
+            "Avernic treads (max)": [
+              31097
             ]
           },
           {
@@ -43376,13 +43412,18 @@
         ],
         "ring": [
           {
+            "Venator ring": [
+              28310
+            ],
             "Lightbearer": [
               25975
             ]
           },
           {
-            "Venator ring": [
-              28310
+            "Archers ring (i)": [
+              11771,
+              25260,
+              26768
             ],
             "Ring of the gods (i)": [
               13202,
@@ -43398,13 +43439,6 @@
               25248,
               26761,
               26762
-            ]
-          },
-          {
-            "Archers ring (i)": [
-              11771,
-              25260,
-              26768
             ]
           },
           {
@@ -45846,6 +45880,9 @@
             ]
           },
           {
+            "Purging staff": [
+              29594
+            ],
             "Twinflame staff": [
               30634
             ],
@@ -46027,9 +46064,6 @@
             "Toxic blowpipe": [
               12924,
               12926
-            ],
-            "Seercull": [
-              6724
             ]
           },
           {
@@ -47452,6 +47486,9 @@
             ]
           },
           {
+            "Soulreaper axe": [
+              28338
+            ],
             "Blade of Saeldor": [
               23997,
               23995
@@ -55345,6 +55382,61 @@
               28114,
               28115,
               30489
+            ],
+            "Prayer items#Neck": [
+              1731,
+              616,
+              8923,
+              29801,
+              19553,
+              19547,
+              12002,
+              29892,
+              29893,
+              22557,
+              19707,
+              1704,
+              1706,
+              1708,
+              1710,
+              1712,
+              11976,
+              11978,
+              12851,
+              12853,
+              11128,
+              33639,
+              4081,
+              10588,
+              12017,
+              25250,
+              26763,
+              12018,
+              25278,
+              26782,
+              6585,
+              1718,
+              1724,
+              10472,
+              10470,
+              10474,
+              12257,
+              12269,
+              12201,
+              22986,
+              22111
+            ]
+          },
+          {
+            "Games necklace": [
+              3867,
+              3865,
+              3863,
+              3861,
+              3859,
+              3857,
+              3855,
+              3853
             ]
           }
         ],
@@ -64499,6 +64591,9 @@
           {
             "Amulet of torture": [
               19553
+            ],
+            "Necklace of anguish": [
+              19547
             ]
           },
           {
@@ -65159,9 +65254,6 @@
             ],
             "Colossal blade": [
               27021
-            ],
-            "Staff of Light": [
-              22296
             ]
           },
           {
@@ -69760,10 +69852,15 @@
             "Rosewood blowpipe": [
               31585,
               31583
-            ],
+            ]
+          },
+          {
             "Bow of Faerdhinen": [
               25862,
               25865
+            ],
+            "Hunters' sunlight crossbow": [
+              28869
             ]
           },
           {
@@ -69772,6 +69869,9 @@
             ]
           },
           {
+            "Scorching bow": [
+              29591
+            ],
             "Karil's crossbow": [
               4734,
               4934,
@@ -69779,30 +69879,23 @@
               4936,
               4937,
               4938
-            ],
-            "Hunters' sunlight crossbow": [
-              28869
-            ],
-            "Scorching bow": [
-              29591
-            ]
-          },
-          {
-            "Rune crossbow": [
-              9185
-            ],
-            "Magic shortbow (i)": [
-              12788
-            ],
-            "Crystal bow": [
-              23983,
-              23985,
-              24123
             ]
           }
         ],
         "shield": [
           {
+            "Twisted buckler": [
+              21000
+            ],
+            "Dragonfire ward": [
+              22003,
+              22002
+            ]
+          },
+          {
+            "Odium ward": [
+              11926
+            ],
             "Antler guard": [
               31081
             ]
@@ -69816,23 +69909,18 @@
             "Unholy book": [
               3842
             ]
-          },
-          {
-            "Book of Balance": [
-              3844
-            ],
-            "Black d'hide shield": [
-              22284
-            ]
           }
         ],
         "ammo": [
           {
-            "Rada's blessing 4": [
-              22947
+            "Ascension bolts": [
+              34684
             ]
           },
           {
+            "Rada's blessing 4": [
+              22947
+            ],
             "God blessing": [
               20220,
               20223,
@@ -69846,8 +69934,8 @@
             ]
           },
           {
-            "Bolt rack": [
-              4740
+            "Sunlight antler bolts": [
+              28872
             ]
           },
           {
@@ -69856,14 +69944,11 @@
               893,
               5621,
               5627
-            ],
-            "Sunlight antler bolts": [
-              28872
             ]
           },
           {
-            "Broad bolts": [
-              11875
+            "Bolt rack": [
+              4740
             ]
           }
         ],
@@ -69928,6 +70013,12 @@
           }
         ],
         "special": [
+          {
+            "Rosewood blowpipe": [
+              31585,
+              31583
+            ]
+          },
           {
             "Toxic blowpipe": [
               12924,
@@ -71221,9 +71312,8 @@
             "Sarachnis cudgel": [
               23528
             ],
-            "Barrelchest anchor": [
-              10887,
-              10888
+            "Belle's folly": [
+              31248
             ]
           }
         ],
@@ -72456,6 +72546,11 @@
             ],
             "Bandos godsword": [
               11804
+            ]
+          },
+          {
+            "Saradomin godsword": [
+              11806
             ]
           }
         ]
@@ -80761,11 +80856,14 @@
             ]
           },
           {
-            "Ghrazi rapier": [
-              22324
+            "Soulreaper axe": [
+              28338
             ]
           },
           {
+            "Ghrazi rapier": [
+              22324
+            ],
             "Osmumten's fang": [
               26219
             ]
@@ -93943,11 +94041,8 @@
             ]
           },
           {
-            "Amethyst arrow": [
-              21326,
-              21332,
-              21334,
-              21336
+            "Seeking amethyst arrow": [
+              33589
             ]
           }
         ],
@@ -94466,34 +94561,27 @@
             ]
           },
           {
-            "Ascension crossbows": [
-              34681
-            ],
             "Scythe of Vitur": [
               22486,
               22325
             ]
           },
           {
-            "Inquisitor's mace": [
-              24417
-            ],
             "Soulreaper axe": [
               28338
+            ],
+            "Inquisitor's mace": [
+              24417
+            ]
+          },
+          {
+            "Ascension crossbows": [
+              34681
             ]
           },
           {
             "Zaryte crossbow": [
               26374
-            ]
-          },
-          {
-            "Armadyl crossbow": [
-              11785
-            ],
-            "Dragon crossbow": [
-              21902,
-              28053
             ]
           }
         ],
@@ -95124,6 +95212,9 @@
             ]
           },
           {
+            "Proselyte hauberk": [
+              9674
+            ],
             "Elite black platebody": [
               29562
             ]
@@ -95167,6 +95258,10 @@
             ]
           },
           {
+            "Proselyte cuisse": [
+              9676,
+              9678
+            ],
             "Elite black platelegs": [
               29564
             ]

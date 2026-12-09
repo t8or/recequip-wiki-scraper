@@ -157,10 +157,15 @@
         "Rosewood blowpipe": [
           31585,
           31583
-        ],
+        ]
+      },
+      {
         "Bow of Faerdhinen": [
           25862,
           25865
+        ],
+        "Hunters' sunlight crossbow": [
+          28869
         ]
       },
       {
@@ -169,6 +174,9 @@
         ]
       },
       {
+        "Scorching bow": [
+          29591
+        ],
         "Karil's crossbow": [
           4734,
           4934,
@@ -176,30 +184,23 @@
           4936,
           4937,
           4938
-        ],
-        "Hunters' sunlight crossbow": [
-          28869
-        ],
-        "Scorching bow": [
-          29591
-        ]
-      },
-      {
-        "Rune crossbow": [
-          9185
-        ],
-        "Magic shortbow (i)": [
-          12788
-        ],
-        "Crystal bow": [
-          23983,
-          23985,
-          24123
         ]
       }
     ],
     "shield": [
       {
+        "Twisted buckler": [
+          21000
+        ],
+        "Dragonfire ward": [
+          22003,
+          22002
+        ]
+      },
+      {
+        "Odium ward": [
+          11926
+        ],
         "Antler guard": [
           31081
         ]
@@ -213,23 +214,18 @@
         "Unholy book": [
           3842
         ]
-      },
-      {
-        "Book of Balance": [
-          3844
-        ],
-        "Black d'hide shield": [
-          22284
-        ]
       }
     ],
     "ammo": [
       {
-        "Rada's blessing 4": [
-          22947
+        "Ascension bolts": [
+          34684
         ]
       },
       {
+        "Rada's blessing 4": [
+          22947
+        ],
         "God blessing": [
           20220,
           20223,
@@ -243,8 +239,8 @@
         ]
       },
       {
-        "Bolt rack": [
-          4740
+        "Sunlight antler bolts": [
+          28872
         ]
       },
       {
@@ -253,14 +249,11 @@
           893,
           5621,
           5627
-        ],
-        "Sunlight antler bolts": [
-          28872
         ]
       },
       {
-        "Broad bolts": [
-          11875
+        "Bolt rack": [
+          4740
         ]
       }
     ],
@@ -325,6 +318,12 @@
       }
     ],
     "special": [
+      {
+        "Rosewood blowpipe": [
+          31585,
+          31583
+        ]
+      },
       {
         "Toxic blowpipe": [
           12924,
