@@ -538,6 +538,11 @@
     ],
     "ring": [
       {
+        "Lightbearer": [
+          25975
+        ]
+      },
+      {
         "Magus ring": [
           28313
         ]
@@ -558,11 +563,6 @@
           25258,
           26767
         ],
-        "Lightbearer": [
-          25975
-        ]
-      },
-      {
         "Brimstone ring": [
           22975
         ]
@@ -583,9 +583,6 @@
         "Zorya's tome": [
           34727,
           34725
-        ],
-        "Volatile Nightmare staff": [
-          24424
         ]
       },
       {
@@ -594,15 +591,18 @@
         ]
       },
       {
-        "Toxic blowpipe": [
-          12924,
-          12926
+        "Volatile Nightmare staff": [
+          24424
+        ],
+        "Accursed sceptre": [
+          27662,
+          27665
         ]
       },
       {
-        "Eye of Ayak": [
-          31115,
-          31113
+        "Toxic blowpipe": [
+          12924,
+          12926
         ]
       }
     ]
@@ -1128,12 +1128,6 @@
         "Toxic blowpipe": [
           12924,
           12926
-        ]
-      },
-      {
-        "Eye of Ayak": [
-          31115,
-          31113
         ]
       }
     ]

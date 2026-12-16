@@ -405,6 +405,11 @@
     ],
     "ring": [
       {
+        "Lightbearer": [
+          25975
+        ]
+      },
+      {
         "Magus ring": [
           28313
         ]
@@ -422,9 +427,7 @@
       {
         "Brimstone ring": [
           22975
-        ]
-      },
-      {
+        ],
         "Seers ring (i)": [
           11770,
           25258,
@@ -857,6 +860,11 @@
     ],
     "ring": [
       {
+        "Lightbearer": [
+          25975
+        ]
+      },
+      {
         "Magus ring": [
           28313
         ]
@@ -874,9 +882,7 @@
       {
         "Brimstone ring": [
           22975
-        ]
-      },
-      {
+        ],
         "Seers ring (i)": [
           11770,
           25258,
@@ -894,7 +900,14 @@
         ]
       }
     ],
-    "special": []
+    "special": [
+      {
+        "Zorya's tome": [
+          34727,
+          34725
+        ]
+      }
+    ]
   },
   {
     "name": "Melee",

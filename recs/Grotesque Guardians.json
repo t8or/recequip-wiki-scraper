@@ -125,6 +125,9 @@
         ]
       },
       {
+        "Inquisitor's hauberk": [
+          24420
+        ],
         "Bandos chestplate": [
           11832
         ]
@@ -172,6 +175,9 @@
         ]
       },
       {
+        "Inquisitor's plateskirt": [
+          24421
+        ],
         "Bandos tassets": [
           11834
         ],
@@ -217,6 +223,10 @@
       {
         "Granite hammer": [
           21742
+        ],
+        "Obligator": [
+          34717,
+          34715
         ],
         "Soulreaper axe": [
           28338
@@ -556,6 +566,13 @@
         ]
       },
       {
+        "Eclipse Moon chestplate": [
+          29004,
+          29031,
+          29049
+        ]
+      },
+      {
         "Crystal body": [
           23975,
           23977,
@@ -575,13 +592,6 @@
           27771,
           33023,
           33025
-        ]
-      },
-      {
-        "Eclipse Moon chestplate": [
-          29004,
-          29031,
-          29049
         ]
       },
       {
@@ -615,6 +625,13 @@
         ]
       },
       {
+        "Eclipse Moon tassets": [
+          29007,
+          29033,
+          29052
+        ]
+      },
+      {
         "Crystal legs": [
           23979,
           23981,
@@ -634,13 +651,6 @@
           27775,
           33027,
           33029
-        ]
-      },
-      {
-        "Eclipse Moon tassets": [
-          29007,
-          29033,
-          29052
         ]
       },
       {
@@ -681,6 +691,9 @@
         "Toxic blowpipe": [
           12924,
           12926
+        ],
+        "Eclipse atlatl": [
+          29000
         ]
       },
       {
@@ -690,14 +703,11 @@
         ]
       },
       {
-        "Eclipse atlatl": [
-          29000
+        "Hunters' sunlight crossbow": [
+          28869
         ]
       },
       {
-        "Hunters' sunlight crossbow": [
-          28869
-        ],
         "Magic shortbow (i)": [
           12788
         ]
