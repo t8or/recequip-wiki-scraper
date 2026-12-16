@@ -34,8 +34,8 @@
         ]
       },
       {
-        "Amulet of fury": [
-          6585
+        "Necklace of Fangs": [
+          34401
         ]
       }
     ],
@@ -128,11 +128,8 @@
         ]
       },
       {
-        "Amethyst arrow": [
-          21326,
-          21332,
-          21334,
-          21336
+        "Seeking amethyst arrow": [
+          33589
         ],
         "Ruby bolts (e)": [
           9242
@@ -226,18 +223,18 @@
           22808,
           22810
         ],
-        "Rosewood blowpipe": [
-          31585,
-          31583
+        "Toxic blowpipe": [
+          12924,
+          12926
         ]
       },
       {
         "Dragon thrownaxe": [
           20849
         ],
-        "Toxic blowpipe": [
-          12924,
-          12926
+        "Rosewood blowpipe": [
+          31585,
+          31583
         ]
       }
     ]

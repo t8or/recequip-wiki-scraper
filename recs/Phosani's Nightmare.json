@@ -354,6 +354,55 @@
     "special": []
   },
   {
+    "name": "Sleepwalkers",
+    "head": [],
+    "neck": [],
+    "cape": [],
+    "body": [],
+    "legs": [],
+    "weapon": [
+      {
+        "Blisterwood stake": [
+          33716
+        ]
+      },
+      {
+        "Webweaver bow": [
+          27652,
+          27655
+        ],
+        "Craw's bow": [
+          22547,
+          22550
+        ]
+      },
+      {
+        "Eye of Ayak": [
+          31115,
+          31113
+        ]
+      },
+      {
+        "Blowpipe": [
+          31577,
+          31575,
+          31581,
+          31579,
+          31585,
+          31583,
+          12924,
+          12926
+        ]
+      }
+    ],
+    "shield": [],
+    "ammo": [],
+    "hands": [],
+    "feet": [],
+    "ring": [],
+    "special": []
+  },
+  {
     "name": "Mage",
     "head": [
       {

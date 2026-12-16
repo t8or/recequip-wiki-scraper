@@ -618,6 +618,11 @@
     ],
     "ring": [
       {
+        "Venator ring": [
+          28310
+        ]
+      },
+      {
         "Ring of suffering (ri)": [
           19710,
           20657,
@@ -625,15 +630,6 @@
           25248,
           26761,
           26762
-        ],
-        "Ring of endurance": [
-          24844,
-          24736
-        ]
-      },
-      {
-        "Venator ring": [
-          28310
         ]
       },
       {
@@ -646,6 +642,10 @@
       {
         "Explorer's ring 4": [
           13128
+        ],
+        "Ring of endurance": [
+          24844,
+          24736
         ]
       }
     ],

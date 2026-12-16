@@ -571,11 +571,11 @@
     ],
     "ring": [
       {
-        "Lightbearer": [
-          25975
-        ],
         "Ultor ring": [
           28307
+        ],
+        "Lightbearer": [
+          25975
         ]
       },
       {
@@ -594,6 +594,9 @@
     ],
     "special": [
       {
+        "Soulflame horn": [
+          30759
+        ],
         "Crimson kisten": [
           33631
         ],
