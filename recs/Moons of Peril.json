@@ -684,26 +684,25 @@
         "Ghrazi rapier": [
           22324
         ],
-        "Scythe of Vitur": [
-          22486,
-          22325
-        ]
-      },
-      {
-        "Blade of Saeldor": [
-          23997,
-          23995
-        ],
         "Noxious halberd": [
           29796
         ]
       },
       {
-        "Voidwaker": [
-          27690
+        "Inquisitor's mace": [
+          24417
         ],
+        "Blade of Saeldor": [
+          23997,
+          23995
+        ]
+      },
+      {
         "Osmumten's fang": [
           26219
+        ],
+        "Voidwaker": [
+          27690
         ],
         "Belle's folly": [
           31248
@@ -716,11 +715,19 @@
           13267,
           13269,
           13271
+        ],
+        "Scythe of Vitur": [
+          22486,
+          22325
         ]
       },
       {
         "Sarachnis cudgel": [
           23528
+        ],
+        "Abyssal tentacle": [
+          12006,
+          26484
         ],
         "Zombie axe": [
           28810
@@ -731,18 +738,18 @@
         "Arkan blade": [
           30955
         ],
+        "Abyssal whip": [
+          4151,
+          12773,
+          12774,
+          26482
+        ],
         "Dragon hasta": [
           22731,
           22734,
           22737,
           22740,
           22743
-        ],
-        "Abyssal whip": [
-          4151,
-          12773,
-          12774,
-          26482
         ]
       }
     ],
@@ -755,16 +762,18 @@
       {
         "Crimson kisten": [
           33631
-        ],
-        "Crystal halberd": [
-          23987,
-          23989,
-          24125
         ]
       },
       {
         "Voidwaker": [
           27690
+        ]
+      },
+      {
+        "Crystal halberd": [
+          23987,
+          23989,
+          24125
         ]
       },
       {
@@ -812,17 +821,21 @@
       {
         "Soulreaper axe": [
           28338
+        ],
+        "Obligator": [
+          34717,
+          34715
         ]
       },
       {
         "Elder maul": [
           21003
         ],
-        "Noxious halberd": [
-          29796
-        ],
         "Colossal blade": [
           27021
+        ],
+        "Noxious halberd": [
+          29796
         ]
       },
       {
@@ -897,27 +910,27 @@
         ]
       },
       {
-        "Ursine chainmace (u)": [
-          27657,
-          27660
+        "Abyssal bludgeon": [
+          13263
         ],
         "Saradomin's blessed sword": [
           12809,
           12808
         ],
+        "Ursine chainmace (u)": [
+          27657,
+          27660
+        ],
         "Zamorakian hasta": [
           11889
-        ],
-        "Abyssal bludgeon": [
-          13263
         ]
       },
       {
+        "Saradomin sword": [
+          11838
+        ],
         "Sarachnis cudgel": [
           23528
-        ],
-        "Zombie axe": [
-          28810
         ],
         "Torag's hammers": [
           4747,
@@ -926,6 +939,9 @@
           4960,
           4961,
           4962
+        ],
+        "Zombie axe": [
+          28810
         ],
         "Dragon mace": [
           1434,
@@ -944,16 +960,16 @@
           13652,
           26708,
           28039
-        ],
-        "Crystal halberd": [
-          23987,
-          23989,
-          24125
         ]
       },
       {
         "Crimson kisten": [
           33631
+        ],
+        "Crystal halberd": [
+          23987,
+          23989,
+          24125
         ],
         "Burning claws": [
           29577
@@ -1006,38 +1022,41 @@
           23997,
           23995
         ],
-        "Noxious halberd": [
-          29796
+        "Ghrazi rapier": [
+          22324
         ]
       },
       {
-        "Ghrazi rapier": [
-          22324
-        ],
         "Abyssal tentacle": [
           12006,
           26484
         ],
-        "Saradomin's blessed sword": [
-          12809,
-          12808
+        "Noxious halberd": [
+          29796
+        ],
+        "Voidwaker": [
+          27690
         ],
         "Abyssal whip": [
           4151,
           12773,
           12774,
           26482
-        ],
-        "Sulphur blades": [
-          29084
         ]
       },
       {
-        "Zombie axe": [
-          28810
-        ],
         "Zamorakian hasta": [
           11889
+        ],
+        "Saradomin's blessed sword": [
+          12809,
+          12808
+        ],
+        "Sulphur blades": [
+          29084
+        ],
+        "Zombie axe": [
+          28810
         ],
         "Dragon scimitar": [
           4587

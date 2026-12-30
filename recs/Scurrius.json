@@ -2159,5 +2159,185 @@
         ]
       }
     ]
+  },
+  {
+    "name": "Magic (high level)",
+    "head": [
+      {
+        "Ancestral hat": [
+          21018
+        ]
+      },
+      {
+        "Virtus mask": [
+          26241
+        ]
+      }
+    ],
+    "neck": [
+      {
+        "Occult necklace": [
+          12002
+        ]
+      }
+    ],
+    "cape": [
+      {
+        "God capes#Imbuing": [
+          29628,
+          13280,
+          13342,
+          21791,
+          24236,
+          24248,
+          21797,
+          29617,
+          21776,
+          24238,
+          24232,
+          21795,
+          24244,
+          24250,
+          21799,
+          29613,
+          21780,
+          24246,
+          24233,
+          21793,
+          24240,
+          24249,
+          21798,
+          29615,
+          21784,
+          24242,
+          24234,
+          34633,
+          34635,
+          34637,
+          34641,
+          34607,
+          34625,
+          34629
+        ]
+      }
+    ],
+    "body": [
+      {
+        "Ancestral robe top": [
+          21021
+        ]
+      },
+      {
+        "Virtus robe top": [
+          26243
+        ]
+      }
+    ],
+    "legs": [
+      {
+        "Ancestral robe bottom": [
+          21024
+        ]
+      },
+      {
+        "Virtus robe bottom": [
+          26245
+        ]
+      }
+    ],
+    "weapon": [
+      {
+        "Sanguinesti staff": [
+          22481,
+          22323
+        ]
+      }
+    ],
+    "shield": [
+      {
+        "Rondache": [
+          34719
+        ]
+      }
+    ],
+    "ammo": [
+      {
+        "Rada's blessing 4": [
+          22947
+        ]
+      },
+      {
+        "Rada's blessing 3": [
+          22945
+        ],
+        "God blessing": [
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235
+        ]
+      }
+    ],
+    "hands": [
+      {
+        "Confliction gauntlets": [
+          31106
+        ]
+      },
+      {
+        "Tormented bracelet": [
+          19544
+        ]
+      }
+    ],
+    "feet": [
+      {
+        "Avernic treads (max)": [
+          31097
+        ]
+      },
+      {
+        "Eternal boots": [
+          13235
+        ]
+      },
+      {
+        "Infinity boots": [
+          6920
+        ],
+        "Aranea boots": [
+          29806
+        ]
+      }
+    ],
+    "ring": [
+      {
+        "Magus ring": [
+          28313
+        ]
+      },
+      {
+        "Seers ring (i)": [
+          11770,
+          25258,
+          26767
+        ],
+        "Ring of the gods (i)": [
+          13202,
+          25252,
+          26764
+        ]
+      }
+    ],
+    "special": [
+      {
+        "Zorya's tome": [
+          34727,
+          34725
+        ]
+      }
+    ]
   }
 ]
