@@ -319,11 +319,14 @@
     ],
     "special": [
       {
-        "Voidwaker": [
-          27690
+        "Elder maul": [
+          21003
         ],
         "Crimson kisten": [
           33631
+        ],
+        "Voidwaker": [
+          27690
         ]
       },
       {
@@ -336,9 +339,6 @@
         ]
       },
       {
-        "Elder maul": [
-          21003
-        ],
         "Ancient godsword": [
           26233
         ]

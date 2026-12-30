@@ -57,13 +57,13 @@
         ]
       },
       {
-        "Justiciar faceguard": [
-          22326
+        "Neitiznot faceguard": [
+          24271
         ]
       },
       {
-        "Neitiznot faceguard": [
-          24271
+        "Justiciar faceguard": [
+          22326
         ]
       },
       {
@@ -253,6 +253,11 @@
           26378,
           26384,
           28256
+        ],
+        "Eclipse Moon chestplate": [
+          29004,
+          29031,
+          29049
         ]
       },
       {
@@ -321,6 +326,11 @@
           26380,
           26386,
           28258
+        ],
+        "Blood Moon tassets": [
+          29025,
+          29045,
+          29070
         ]
       },
       {
@@ -363,9 +373,6 @@
       {
         "Ghrazi rapier": [
           22324
-        ],
-        "Noxious halberd": [
-          29796
         ]
       },
       {
@@ -382,6 +389,9 @@
         ],
         "Belle's folly": [
           31248
+        ],
+        "Noxious halberd": [
+          29796
         ]
       }
     ],
@@ -391,9 +401,6 @@
           22322,
           22441,
           24186
-        ],
-        "Rondache": [
-          34719
         ]
       },
       {
@@ -407,6 +414,9 @@
         "Dragonfire shield": [
           11284,
           11283
+        ],
+        "Rondache": [
+          34719
         ]
       }
     ],
@@ -530,11 +540,13 @@
     ],
     "special": [
       {
-        "Voidwaker": [
-          27690
-        ],
         "Burning claws": [
           29577
+        ]
+      },
+      {
+        "Voidwaker": [
+          27690
         ]
       },
       {
@@ -604,41 +616,9 @@
           25906,
           25908,
           26683
-        ]
-      },
-      {
+        ],
         "Masori mask (f)": [
           27235
-        ],
-        "Crystal helm": [
-          23971,
-          23973,
-          27705,
-          27707,
-          27717,
-          27719,
-          27729,
-          27731,
-          27741,
-          27743,
-          27753,
-          27755,
-          27765,
-          27767,
-          27777,
-          27779,
-          33031,
-          33033
-        ]
-      },
-      {
-        "Armadyl helmet": [
-          11826
-        ]
-      },
-      {
-        "Helm of Neitiznot": [
-          10828
         ]
       },
       {
@@ -651,6 +631,31 @@
           26475,
           27006
         ]
+      },
+      {
+        "Armadyl helmet": [
+          11826
+        ]
+      },
+      {
+        "Karil's coif": [
+          4732,
+          4928,
+          4929,
+          4930,
+          4931,
+          4932
+        ]
+      },
+      {
+        "Blessed coif": [
+          12496,
+          12512,
+          12504,
+          10382,
+          10390,
+          10374
+        ]
       }
     ],
     "neck": [
@@ -662,11 +667,6 @@
       {
         "Necklace of anguish": [
           19547
-        ]
-      },
-      {
-        "Necklace of Fangs": [
-          34401
         ]
       },
       {
@@ -713,15 +713,15 @@
         ]
       },
       {
-        "Ranging cape": [
-          9756,
-          9757
-        ]
-      },
-      {
         "Ava's accumulator": [
           10499,
           13337
+        ]
+      },
+      {
+        "Ranging cape": [
+          9756,
+          9757
         ]
       }
     ],
@@ -729,26 +729,17 @@
       {
         "Masori body (f)": [
           27238
-        ],
-        "Crystal body": [
-          23975,
-          23977,
-          27697,
-          27699,
-          27709,
-          27711,
-          27721,
-          27723,
-          27733,
-          27735,
-          27745,
-          27747,
-          27757,
-          27759,
-          27769,
-          27771,
-          33023,
-          33025
+        ]
+      },
+      {
+        "Elite void top": [
+          13072,
+          20467,
+          24178,
+          33480,
+          33482,
+          26469,
+          27003
         ]
       },
       {
@@ -774,17 +765,9 @@
           10378,
           10386,
           10370
-        ]
-      },
-      {
-        "Elite void top": [
-          13072,
-          20467,
-          24178,
-          33480,
-          33482,
-          26469,
-          27003
+        ],
+        "Black d'hide body": [
+          2503
         ]
       }
     ],
@@ -792,26 +775,17 @@
       {
         "Masori chaps (f)": [
           27241
-        ],
-        "Crystal legs": [
-          23979,
-          23981,
-          27701,
-          27703,
-          27713,
-          27715,
-          27725,
-          27727,
-          27737,
-          27739,
-          27749,
-          27751,
-          27761,
-          27763,
-          27773,
-          27775,
-          33027,
-          33029
+        ]
+      },
+      {
+        "Elite void robe": [
+          13073,
+          20471,
+          24180,
+          33488,
+          33490,
+          26471,
+          27004
         ]
       },
       {
@@ -837,17 +811,9 @@
           10380,
           10388,
           10372
-        ]
-      },
-      {
-        "Elite void robe": [
-          13073,
-          20471,
-          24180,
-          33488,
-          33490,
-          26471,
-          27004
+        ],
+        "Black d'hide chaps": [
+          2497
         ]
       }
     ],
@@ -863,20 +829,20 @@
         ]
       },
       {
-        "Bow of Faerdhinen": [
-          25862,
-          25865
-        ]
-      },
-      {
         "Hunters' sunlight crossbow": [
           28869
         ]
       },
       {
+        "Bow of Faerdhinen": [
+          25862,
+          25865
+        ],
         "Zaryte crossbow": [
           26374
-        ],
+        ]
+      },
+      {
         "Armadyl crossbow": [
           11785
         ],
@@ -899,6 +865,14 @@
         ]
       },
       {
+        "Odium ward": [
+          11926
+        ]
+      },
+      {
+        "Book of Law": [
+          12610
+        ],
         "Anti-dragon shield": [
           1540
         ]
@@ -906,34 +880,41 @@
     ],
     "ammo": [
       {
-        "Seeking dragon arrow": [
-          33595
-        ],
         "Diamond dragon bolts (e)": [
           21946
         ],
-        "Moonlight antler bolts": [
-          28878
+        "Ruby dragon bolts (e)": [
+          21944
         ]
       },
       {
-        "Seeking amethyst arrow": [
-          33589
+        "Seeking dragon arrow": [
+          33595
         ],
-        "Diamond bolts (e)": [
-          9243
+        "Dragon arrow": [
+          11212,
+          11227,
+          11228,
+          11229
+        ]
+      },
+      {
+        "Moonlight antler bolts": [
+          28878
         ],
         "Sunlight antler bolts": [
           28872
         ]
       },
       {
-        "Dragon arrow": [
-          11212,
-          11227,
-          11228,
-          11229
+        "Diamond bolts (e)": [
+          9243
         ],
+        "Ruby bolts (e)": [
+          9242
+        ]
+      },
+      {
         "Runite bolts": [
           9144,
           9291,
@@ -942,28 +923,6 @@
         ],
         "Amethyst broad bolts": [
           21316
-        ]
-      },
-      {
-        "Seeking rune arrow": [
-          33583
-        ],
-        "Broad bolts": [
-          11875
-        ],
-        "Adamant bolts": [
-          9143,
-          9290,
-          9297,
-          9304
-        ]
-      },
-      {
-        "Amethyst arrow": [
-          21326,
-          21332,
-          21334,
-          21336
         ]
       }
     ],
@@ -974,24 +933,6 @@
         ]
       },
       {
-        "Barrows gloves": [
-          7462
-        ]
-      },
-      {
-        "Dragon gloves": [
-          7461
-        ]
-      },
-      {
-        "Rune gloves": [
-          7460
-        ]
-      },
-      {
-        "Regen bracelet": [
-          11133
-        ],
         "Void knight gloves": [
           8842,
           20475,
@@ -1000,6 +941,32 @@
           33494,
           26467,
           27002
+        ]
+      },
+      {
+        "Barrows gloves": [
+          7462
+        ]
+      },
+      {
+        "Blessed vambraces": [
+          12490,
+          12506,
+          12498,
+          10376,
+          10384,
+          10368
+        ],
+        "Black d'hide vambraces": [
+          2491
+        ]
+      },
+      {
+        "Dragon gloves": [
+          7461
+        ],
+        "Rune gloves": [
+          7460
         ]
       }
     ],
@@ -1017,6 +984,11 @@
       {
         "Pegasian boots": [
           13237
+        ]
+      },
+      {
+        "Ranger boots": [
+          2577
         ]
       },
       {
@@ -1044,6 +1016,15 @@
         ]
       },
       {
+        "Brimstone ring": [
+          22975
+        ],
+        "Ring of shadows": [
+          28329,
+          28327
+        ]
+      },
+      {
         "Ring of suffering (i)": [
           19710,
           20657,
@@ -1051,9 +1032,7 @@
           25248,
           26761,
           26762
-        ]
-      },
-      {
+        ],
         "Ring of the gods (i)": [
           13202,
           25252,
@@ -1061,8 +1040,8 @@
         ]
       },
       {
-        "Brimstone ring": [
-          22975
+        "Explorer's ring 4": [
+          13128
         ]
       }
     ],
@@ -1304,15 +1283,15 @@
         ]
       },
       {
-        "Bloodbark body": [
-          25404
-        ]
-      },
-      {
         "Blue Moon chestplate": [
           29013,
           29037,
           29058
+        ]
+      },
+      {
+        "Bloodbark body": [
+          25404
         ]
       }
     ],
@@ -1338,15 +1317,15 @@
         ]
       },
       {
-        "Bloodbark legs": [
-          25416
-        ]
-      },
-      {
         "Blue Moon tassets": [
           29016,
           29039,
           29061
+        ]
+      },
+      {
+        "Bloodbark legs": [
+          25416
         ]
       }
     ],
